@@ -1,0 +1,11 @@
+record_type,stage_or_rank,stage_or_journey_label,strict_sessions,any_order_sessions,total_sessions,pct_of_total_sessions,previous_stage_sessions,step_conversion_rate_pct,step_dropoff_sessions,step_dropoff_rate_pct,overall_completion_from_stage1_pct,skipped_prior_stage_sessions
+combined_funnel,1,Homepage,57038,57038.0,108401,52.6176,57038,100.0,0,0.0,100.0,0
+combined_funnel,2,Product Page,22971,60232.0,108401,21.1908,57038,40.2732,34067,59.7268,40.2732,37261
+combined_funnel,3,Cart,6411,11132.0,108401,5.9142,22971,27.9091,16560,72.0909,11.2399,4721
+combined_funnel,4,Checkout,3350,4586.0,108401,3.0904,6411,52.2539,3061,47.7461,5.8733,1236
+combined_funnel,5,Purchase,1056,1715.0,108401,0.9742,3350,31.5224,2294,68.4776,1.8514,659
+event_only_funnel,1,page_view,98555,98555.0,108401,90.9171,98555,100.0,0,0.0,100.0,0
+event_only_funnel,2,view_item,25567,25943.0,108401,23.5856,98555,25.9419,72988,74.0581,25.9419,376
+event_only_funnel,3,add_to_cart,2070,2201.0,108401,1.9096,25567,8.0964,23497,91.9036,2.1004,131
+event_only_funnel,4,begin_checkout,829,4585.0,108401,0.7648,2070,40.0483,1241,59.9517,0.8412,3756
+event_only_funnel,5,purchase,419,1617.0,108401,0.3865,829,50.5428,410,49.4572,0.4251,1198

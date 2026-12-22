@@ -1,0 +1,22 @@
+metric,value,unit,notes
+Reporting Period,2020-11-01 to 2020-11-30,30 days,All 30 daily GA4 tables verified
+Total Events,"1,472,712",events,0 missing user_pseudo_id or ga_session_id
+Total Users,"79,421",distinct users,Distinct user_pseudo_id
+New Users (Nov 2020),"73,018",distinct users,91.94% of users (min ga_session_number = 1)
+Returning-Only Users (Nov 2020),"6,403",distinct users,8.06% of users (all sessions > 1)
+Total Sessions,"108,401",distinct sessions,"Distinct (user_pseudo_id, ga_session_id)"
+New-User Sessions,"73,038",sessions,67.38% of sessions
+Returning-User Sessions,"35,363",sessions,32.62% of sessions
+Total Page Views,"453,904",page_view events,Count of event_name = 'page_view'
+Total Engagement Time,"9,517,078,465",milliseconds,"2,643.63 hours"
+Average Engagement Time (sec),87.80,seconds / session,"87,795.12 ms / session"
+Average Engagement Time (min),1.4633,minutes / session,Total engagement_time_msec / total_sessions
+Engaged Sessions,"91,363",sessions,GA4 session_engaged = 1 (coalesced string/int)
+Bounced Sessions,"17,038",sessions,Total sessions - Engaged sessions
+Engagement Rate,84.28%,percent,84.2824% exact
+Bounce Rate,15.72%,percent,100% - Engagement Rate (15.7176% exact)
+Pages per Session,4.19,pages / session,4.1873 exact
+Average Sessions per User,1.36,sessions / user,1.3649 exact
+Sessions with Purchase,"1,617",sessions,Distinct sessions with >= 1 purchase event
+Total Purchase Events,"2,054",purchase events,Event count (distinct from session count)
+Session Purchase Conversion Rate,1.49%,percent,"1,617 / 108,401 (1.4917% exact)"

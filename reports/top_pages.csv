@@ -1,0 +1,6 @@
+page_rank,page_path,page_views,unique_visitors,sessions_with_page,raw_url_variants,total_site_page_views,pct_of_total_page_views
+1,/,87100,47897,57024,8,453904,19.1891
+2,/basket.html,29010,9047,10590,2,453904,6.3912
+3,/store.html,21696,9572,11323,5,453904,4.7799
+4,/signin.html,16552,8991,10947,2,453904,3.6466
+5,/google+redesign/apparel/mens,16040,8542,10124,3,453904,3.5338

@@ -1,0 +1,7 @@
+attribution_scope,source_rank,source,medium,sessions,users,engaged_sessions,bounced_sessions,total_sessions_in_scope,pct_of_sessions,engagement_rate_pct,bounce_rate_pct,source_label
+session_event_params,1,google,organic,25413,22779,22992,2421,108401,23.4435,90.4734,9.5266,google / organic
+session_event_params,2,(not set in event_params),(not set in event_params),23195,19009,17663,5532,108401,21.3974,76.15,23.85,(not set in event_params) / (not set in event_params)
+session_event_params,3,shop.googlemerchandisestore.com,referral,18400,14330,13583,4817,108401,16.974,73.8207,26.1793,shop.googlemerchandisestore.com / referral
+first_user_traffic_source,1,google,organic,33161,30440,29473,3688,108401,30.591,88.8785,11.1215,google / organic
+first_user_traffic_source,2,(direct),(none),25050,22795,21327,3723,108401,23.1086,85.1377,14.8623,(direct) / (none)
+first_user_traffic_source,3,<Other>,<Other>,14971,14653,14039,932,108401,13.8108,93.7746,6.2254,<Other> / <Other>

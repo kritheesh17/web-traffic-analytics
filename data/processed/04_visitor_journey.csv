@@ -1,0 +1,61 @@
+record_type,stage_or_rank,stage_or_journey_label,strict_sessions,any_order_sessions,total_sessions,pct_of_total_sessions
+combined_funnel,1,Homepage,57038,57038,108401,52.6176
+combined_funnel,2,Product Page,22971,60232,108401,21.1908
+combined_funnel,3,Cart,6411,11132,108401,5.9142
+combined_funnel,4,Checkout,3350,4586,108401,3.0904
+combined_funnel,5,Purchase,1056,1715,108401,0.9742
+event_only_funnel,1,page_view,98555,98555,108401,90.9171
+event_only_funnel,2,view_item,25567,25943,108401,23.5856
+event_only_funnel,3,add_to_cart,2070,2201,108401,1.9096
+event_only_funnel,4,begin_checkout,829,4585,108401,0.7648
+event_only_funnel,5,purchase,419,1617,108401,0.3865
+top_stage_journey,1,Product Page,33126,,108401,30.5588
+top_stage_journey,2,Homepage,32528,,108401,30.0071
+top_stage_journey,3,(Other Non-Funnel Pages / No Mapped Stage),14498,,108401,13.3744
+top_stage_journey,4,Homepage -> Product Page,12200,,108401,11.2545
+top_stage_journey,5,Homepage -> Product Page -> Homepage,1332,,108401,1.2288
+top_stage_journey,6,Homepage -> Product Page -> Cart,1283,,108401,1.1836
+top_stage_journey,7,Homepage -> Product Page -> Homepage -> Product Page,1059,,108401,0.9769
+top_stage_journey,8,Product Page -> Homepage,927,,108401,0.8552
+top_stage_journey,9,Product Page -> Homepage -> Product Page,765,,108401,0.7057
+top_stage_journey,10,Cart,701,,108401,0.6467
+top_stage_journey,11,Product Page -> Cart,700,,108401,0.6458
+top_stage_journey,12,Homepage -> Product Page -> Cart -> Product Page -> Homepage -> Product Page -> Cart -> Checkout -> Homepage -> Product Page -> Homepage -> Product Page -> Homepage -> Product Page -> Cart,505,,108401,0.4659
+top_stage_journey,13,Product Page -> Cart -> Product Page,493,,108401,0.4548
+top_stage_journey,14,Homepage -> Product Page -> Cart -> Product Page,418,,108401,0.3856
+top_stage_journey,15,Homepage -> Cart,277,,108401,0.2555
+top_stage_journey,16,Homepage -> Product Page -> Homepage -> Product Page -> Cart -> Checkout -> Homepage,269,,108401,0.2482
+top_stage_journey,17,Homepage -> Product Page -> Homepage -> Product Page -> Cart -> Checkout,236,,108401,0.2177
+top_stage_journey,18,Homepage -> Product Page -> Homepage -> Product Page -> Homepage,220,,108401,0.203
+top_stage_journey,19,Homepage -> Product Page -> Cart -> Checkout -> Purchase,202,,108401,0.1863
+top_stage_journey,20,Homepage -> Product Page -> Cart -> Checkout,191,,108401,0.1762
+top_stage_journey,21,Cart -> Product Page,189,,108401,0.1744
+top_stage_journey,22,Homepage -> Product Page -> Homepage -> Product Page -> Homepage -> Product Page,181,,108401,0.167
+top_stage_journey,23,Homepage -> Product Page -> Cart -> Product Page -> Homepage -> Product Page -> Cart -> Checkout -> Homepage -> Product Page -> Homepage -> Product Page -> Cart -> Homepage -> Product Page -> Cart,157,,108401,0.1448
+top_stage_journey,24,Homepage -> Product Page -> Cart -> Product Page -> Cart,156,,108401,0.1439
+top_stage_journey,25,Product Page -> Cart -> Checkout,152,,108401,0.1402
+top_page_journey,1,/,30168,,108401,27.83
+top_page_journey,2,/google+redesign/shop+by+brand/youtube,5322,,108401,4.9095
+top_page_journey,3,/google+redesign/apparel,2922,,108401,2.6955
+top_page_journey,4,/store.html,1913,,108401,1.7647
+top_page_journey,5,/google+redesign/lifestyle/drinkware,1715,,108401,1.5821
+top_page_journey,6,/google+redesign/apparel/mens/mens+t+shirts,1183,,108401,1.0913
+top_page_journey,7,/google+redesign/lifestyle/bags,1093,,108401,1.0083
+top_page_journey,8,/ -> /signin.html,1049,,108401,0.9677
+top_page_journey,9,/store-policies/frequently-asked-questions/,920,,108401,0.8487
+top_page_journey,10,/google+redesign/apparel/google+dino+game+tee,791,,108401,0.7297
+top_page_journey,11,/google+redesign/apparel/mens,773,,108401,0.7131
+top_page_journey,12,/google+redesign/accessories,723,,108401,0.667
+top_page_journey,13,/ -> /google+redesign/new -> /google+redesign/apparel -> /google+redesign/apparel/hats -> /google+redesign/apparel/kids -> ...,717,,108401,0.6614
+top_page_journey,14,/ -> /google+redesign/apparel/hats -> /basket.html,681,,108401,0.6282
+top_page_journey,15,/google+redesign/apparel/youtube+icon+hoodie+black,557,,108401,0.5138
+top_page_journey,16,/signin.html,549,,108401,0.5065
+top_page_journey,17,/ -> /google+redesign/apparel/mens,534,,108401,0.4926
+top_page_journey,18,/google+redesign/stationery/stickers,520,,108401,0.4797
+top_page_journey,19,/signin.html -> /myaccount.html,510,,108401,0.4705
+top_page_journey,20,/basket.html,507,,108401,0.4677
+top_page_journey,21,/ -> /google+redesign/apparel/hats -> / -> /signin.html -> /google+redesign/apparel/hats -> ...,497,,108401,0.4585
+top_page_journey,22,/google redesign/lifestyle/drinkware,467,,108401,0.4308
+top_page_journey,23,/ -> /google+redesign/clearance,445,,108401,0.4105
+top_page_journey,24,/google+redesign/clearance,400,,108401,0.369
+top_page_journey,25,/ -> /google+redesign/new,372,,108401,0.3432

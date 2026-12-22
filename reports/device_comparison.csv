@@ -1,0 +1,4 @@
+device_category,users,sessions,page_views,total_engagement_time_msec,avg_engagement_time_sec,avg_engagement_time_min,engaged_sessions,bounced_sessions,engagement_rate_pct,bounce_rate_pct,pages_per_session,purchase_sessions,purchase_events,purchase_conversion_rate_pct,multi_device_sessions_count,total_sessions_all_devices,session_share_pct,diff_vs_desktop_eng_rate_pp,diff_vs_desktop_bounce_rate_pp,diff_vs_desktop_conv_rate_pp,diff_vs_desktop_avg_eng_sec,diff_vs_desktop_pages_per_sess
+desktop,46310,62820,261778,5349183541,85.15,1.4192,52867,9953,84.1563,15.8437,4.1671,909,1144,1.447,0,108401,57.9515,0.0,0.0,0.0,0.0,0.0
+mobile,31824,43201,181808,3966910198,91.82,1.5304,36461,6740,84.3985,15.6015,4.2084,676,872,1.5648,0,108401,39.853,0.2422,-0.2422,0.1178,6.67,0.0413
+tablet,1789,2380,10318,200984726,84.45,1.4075,2035,345,85.5042,14.4958,4.3353,32,38,1.3445,0,108401,2.1956,1.3479,-1.3479,-0.1025,-0.7,0.1682

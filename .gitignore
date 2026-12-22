@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Credentials and secrets (never commit)
+.env
+.env.*
+*credentials*.json
+*service-account*.json
+*service_account*.json
+*client_secret*.json
+*keyfile*.json
+application_default_credentials.json
+*.pem
+*.key
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large local raw exports (optional: keep tracked small metadata/gitkeep only)
+data/raw/*.csv
+data/raw/*.parquet
+!data/raw/.gitkeep
