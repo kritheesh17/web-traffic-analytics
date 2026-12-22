@@ -457,7 +457,7 @@ def build_docx_report(root: Path | str | None = None) -> Path:
         doc,
         "Chronological stage progression was evaluated within individual (user_pseudo_id, ga_session_id) sessions where "
         "each subsequent stage occurred strictly after the previous stage timestamp. To avoid assuming every visitor "
-        "starts on the homepage, Table 8 reports both strict sequential counts and any-order stage reach (exposing stage-skipping), "
+        "follows a single linear flow, Table 8 reports both strict sequential counts and any-order stage reach, "
         "alongside the pure GA4 ecommerce event funnel (page_view → view_item → add_to_cart → begin_checkout → purchase).",
     )
     _add_body(
@@ -465,8 +465,10 @@ def build_docx_report(root: Path | str | None = None) -> Path:
         f"Of {int(k['total_sessions']):,} total sessions, {hp_sessions:,} (52.62%) visited the Homepage (/), and {purch_strict:,} "
         f"completed the full strict sequential journey Homepage → Product Page → Cart → Checkout → Purchase "
         f"({overall_completion:.2f}% completion from Homepage; 0.97% of all sessions). However, {prod_any:,} sessions reached "
-        f"Product Page overall compared with {prod_strict:,} strictly after Homepage—showing that {prod_any - prod_strict:,} "
-        f"sessions bypassed the homepage (e.g., landing directly on product or category URLs).",
+        f"Product Page overall compared with {prod_strict:,} under strict chronological order from Homepage: "
+        f"{prod_any - prod_strict:,} sessions reached a Product Page without satisfying the strict chronological "
+        f"Homepage → Product Page sequence in the same session. This does not prove that they never visited the homepage; "
+        f"some may have visited it later or followed a different navigation path.",
     )
     _add_body(
         doc,
@@ -479,19 +481,20 @@ def build_docx_report(root: Path | str | None = None) -> Path:
         "1,617 Sessions Containing a Purchase Event: ",
         f"Distinct (user_pseudo_id, ga_session_id) sessions with at least one event_name = 'purchase' event "
         f"(1.49% session conversion rate; {int(k['total_purchase_events']):,} total purchase events occurred across those 1,617 sessions). "
-        f"Only {int(ev_f.iloc[4]['strict_sessions']):,} of these followed all five pure-event steps (page_view → view_item → add_to_cart → begin_checkout → purchase) in strict order.",
+        f"Only {int(ev_f.iloc[4]['strict_sessions']):,} of these satisfied all five pure-event steps (page_view → view_item → add_to_cart → begin_checkout → purchase) in strict chronological order.",
     )
     _add_bullet(
         doc,
         "1,715 Combined Purchase-Stage Sessions (Any Order): ",
         "Distinct sessions matching event_name = 'purchase' OR viewing confirmation pages (/ordercompleted.html, /basket.html/order-confirmed). "
-        "The +98 sessions above 1,617 reflect confirmation page views without an accompanying purchase event (e.g., order-status reloads or tracking gaps), regardless of prior funnel path.",
+        "The +98 sessions above 1,617 reflect sessions that recorded a confirmation page view without an accompanying purchase event, regardless of prior funnel path.",
     )
     _add_bullet(
         doc,
         "1,056 Strict Chronological Combined-Funnel Sessions: ",
         f"Subset of the 1,715 sessions completing every stage Homepage → Product Page → Cart → Checkout → Purchase in strict timestamp order "
-        f"within the same session. The remaining {int(comb.iloc[4]['any_order_sessions']) - purch_strict:,} sessions skipped an earlier stage (direct product entry or returning with saved cart items).",
+        f"within the same session. The remaining {int(comb.iloc[4]['any_order_sessions']) - purch_strict:,} sessions reached the combined Purchase stage "
+        f"but did not satisfy the complete five-stage chronological sequence within the same session. The available data does not establish the exact reason for each session's missing sequence.",
     )
     funnel_rows = [
         [
@@ -660,7 +663,7 @@ def build_docx_report(root: Path | str | None = None) -> Path:
     _add_bullet(doc, "Dataset Obfuscation & Privacy Masking: ", "Public sample data replaces or masks sensitive values (e.g., <Other>, (data deleted), null gclid/dclid values) and may contain internal consistency artifacts; findings cannot be compared directly to the live GA4 demo property.")
     _add_bullet(doc, "2020 GA4 Schema Constraints: ", "collected_traffic_source and session_traffic_source_last_click were introduced in later years and do not exist here. Session-level attribution relies on event_params (source, medium), leaving 23,195 sessions (21.40%) as '(not set in event_params)' and 18,400 (16.97%) as self-referrals from shop.googlemerchandisestore.com.")
     _add_bullet(doc, "Seasonality Window (November 2020): ", "Data covers a single 30-day window coinciding with Black Friday / Cyber Monday and COVID-19-era ecommerce patterns; traffic volume and conversion patterns may not generalize to non-holiday months.")
-    _add_bullet(doc, "Session Boundary & Cross-Session Journeys: ", f"Strict sequential funnel counts only progressions within a single (user_pseudo_id, ga_session_id) session. Any-order counts ({cart_any:,} Cart, 4,586 Checkout, 1,715 Purchase vs 1,056 strict Purchase) confirm that multi-session buyers and direct product landings skip earlier stages.")
+    _add_bullet(doc, "Session Boundary & Non-Strict Sequences: ", f"Strict sequential funnel counts only progressions within a single (user_pseudo_id, ga_session_id) session in strict timestamp order. Any-order counts ({prod_any:,} Product Page, {cart_any:,} Cart, 4,586 Checkout, 1,715 Purchase vs. 1,056 strict Purchase) show sessions that reached each stage without satisfying the complete five-stage chronological sequence in that session; aggregated stage counts do not establish whether individual sessions visited stages in a different order, omitted an earlier step, or spanned multiple sessions.")
     _add_bullet(doc, "Observational Data Only: ", "Metrics describe observed historical correlations and funnel drop-offs; causal impact of any site change requires controlled experimentation (A/B testing).")
 
     out_docx = paths.reports_dir / "Website_Traffic_Analytics_Google_Merchandise_Store.docx"

@@ -291,7 +291,7 @@ def compute_funnel_metrics(df_funnel: pd.DataFrame) -> pd.DataFrame:
     sub["step_dropoff_sessions"] = step_drop_sessions
     sub["step_dropoff_rate_pct"] = np.round(step_drop_pct, 4)
     sub["overall_completion_from_stage1_pct"] = np.round(strict / stage1 * 100.0, 4)
-    sub["skipped_prior_stage_sessions"] = any_ord - strict
+    sub["non_strict_sequence_sessions"] = any_ord - strict
     return sub
 
 
@@ -574,7 +574,7 @@ def plot_visitor_journey_funnel(journey_summary: pd.DataFrame, data: ProcessedDa
     y_pos = np.arange(len(stages))[::-1]
     max_val = max(max(strict_vals), max(any_vals))
 
-    ax1.barh(y_pos, any_vals, height=0.58, color="#CBD5E1", alpha=0.85, label="Any-Order Stage Reach (Includes Stage-Skippers)")
+    ax1.barh(y_pos, any_vals, height=0.58, color="#CBD5E1", alpha=0.85, label="Any-Order Stage Reach (All Sessions Reaching Stage)")
     ax1.barh(y_pos, strict_vals, height=0.40, color=PALETTE["navy"], label="Strict Chronological Order (Homepage → Purchase)")
 
     ax1.set_yticks(y_pos)

@@ -115,6 +115,7 @@ def test_visitor_journey_chronological_and_dropoffs(datasets):
         assert len(sub) == 5
         assert sub["strict_sessions"].is_monotonic_decreasing
         assert (sub["strict_sessions"] <= sub["any_order_sessions"]).all()
+        assert (sub["non_strict_sequence_sessions"] == sub["any_order_sessions"] - sub["strict_sessions"]).all()
 
         for idx in range(1, len(sub)):
             prev_n = int(sub.loc[idx - 1, "strict_sessions"])

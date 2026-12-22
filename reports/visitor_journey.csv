@@ -1,4 +1,4 @@
-record_type,stage_or_rank,stage_or_journey_label,strict_sessions,any_order_sessions,total_sessions,pct_of_total_sessions,previous_stage_sessions,step_conversion_rate_pct,step_dropoff_sessions,step_dropoff_rate_pct,overall_completion_from_stage1_pct,skipped_prior_stage_sessions
+record_type,stage_or_rank,stage_or_journey_label,strict_sessions,any_order_sessions,total_sessions,pct_of_total_sessions,previous_stage_sessions,step_conversion_rate_pct,step_dropoff_sessions,step_dropoff_rate_pct,overall_completion_from_stage1_pct,non_strict_sequence_sessions
 combined_funnel,1,Homepage,57038,57038.0,108401,52.6176,57038,100.0,0,0.0,100.0,0
 combined_funnel,2,Product Page,22971,60232.0,108401,21.1908,57038,40.2732,34067,59.7268,40.2732,37261
 combined_funnel,3,Cart,6411,11132.0,108401,5.9142,22971,27.9091,16560,72.0909,11.2399,4721
